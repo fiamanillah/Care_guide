@@ -1,0 +1,23 @@
+services:
+    mongodb:
+        image: mongo:latest
+        container_name: express_class_template_mongodb
+        restart: unless-stopped
+        environment:
+            MONGO_INITDB_DATABASE: care_guide
+        ports:
+            - '27017:27017'
+        volumes:
+            - express_class_template_mongo_data:/data/db
+        networks:
+            - express_class_template_network
+
+networks:
+    express_class_template_network:
+        driver: bridge
+        name: express_class_template_network
+
+volumes:
+    express_class_template_mongo_data:
+        driver: local
+        name: express_class_template_mongo_data

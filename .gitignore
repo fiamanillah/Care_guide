@@ -34,3 +34,11 @@ npm-debug.log*
 # Misc
 .DS_Store
 *.pem
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
